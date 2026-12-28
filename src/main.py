@@ -1,11 +1,21 @@
 from sys import argv
+
 from pytube import YouTube
 
-path = "./youtube-downloads"
-link = argv[1]
 
-yt = YouTube(link)
+def main():
+    path = "./youtube-downloads"
+    link = argv[1]
 
-yt = yt.streams.get_highest_resolution()
+    # Create YouTube object
+    yt = YouTube(link)
 
-yt.download(path)
+    # Retrieve highest resolution from available streams
+    video = yt.streams.get_highest_resolution()
+
+    # Download video
+    video.download(path)
+
+
+if __name__ == "__main__":
+    main()
