@@ -21,7 +21,7 @@ A simple Python program that downloads YouTube videos in their highest available
 1. Clone the repository:
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/mup8455/youtube-downloader
    ```
 
 2. Navigate into the repository:
